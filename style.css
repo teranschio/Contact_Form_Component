@@ -1,0 +1,263 @@
+/* COMMON STYLES: */
+
+@import url("https://fonts.googleapis.com/css2?family=Karla:wght@400;700&display=swap");
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+html {
+  font-family: "Karla", sans-serif;
+  font-size: 16px;
+}
+
+body {
+  background-color: #e0f1e7;
+  padding: 3%;
+  position: relative;
+}
+
+/* MAIN STYLES: */
+
+.main-container {
+  box-shadow: 1px 1px 5px 0px rgba(0, 0, 0, 0.75);
+  background-color: white;
+  padding: 15px;
+  max-width: 300px;
+  border-radius: 10px;
+}
+
+.query-selector,
+.name {
+  display: flex;
+  flex-direction: column;
+}
+
+.query-selector {
+  gap: 10px;
+}
+
+.query-selector label {
+  border: 1px solid black;
+  border-radius: 5px;
+  padding: 10px;
+  height: 35px;
+  width: 100%;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.query-selector label:hover {
+  border: 1px solid hsl(186, 15%, 59%);
+}
+
+.query-selector label:has(input[type="radio"]:checked) {
+  background-color: #e0f1e7;
+  border-color: hsl(169, 82%, 27%);
+  font-weight: 400;
+}
+
+.first input,
+.last input,
+.emailid input {
+  height: 35px;
+  width: 100%;
+  outline: none;
+  border: 1px solid black;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-family: inherit;
+  font-weight: 400;
+  padding-left: 10px;
+}
+
+.first input:hover,
+.last input:hover,
+.emailid input:hover,
+textarea:hover {
+  border: 1.5px solid hsl(169, 82%, 27%);
+  cursor: pointer;
+}
+
+.first,
+.last,
+.emailid,
+.comment,
+.query,
+.declaration,
+h2 {
+  margin-bottom: 15px;
+  font-size: 0.9rem;
+  color: hsl(187, 24%, 22%);
+  font-weight: 400;
+}
+
+h2 {
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.declaration {
+  display: flex;
+  align-items: center;
+}
+
+form label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.declaration label {
+  display: inline;
+  margin-left: 10px;
+  margin-bottom: 0px;
+}
+
+.declaration,
+.declaration input,
+.declaration label {
+  cursor: pointer;
+}
+
+textarea {
+  border: 1px solid black;
+  border-radius: 5px;
+  resize: none;
+  outline: none;
+  width: 100%;
+  height: 150px;
+  font-size: 1rem;
+  font-family: inherit;
+  font-weight: 400;
+  padding: 10px;
+}
+
+.color-green {
+  color: hsl(169, 82%, 27%);
+}
+
+button {
+  width: 100%;
+  height: 35px;
+  border: none;
+  border-radius: 5px;
+  background-color: hsl(169, 82%, 27%);
+  color: white;
+}
+
+button:hover {
+  cursor: pointer;
+  background-color: hsl(187, 24%, 22%);
+}
+
+input[type="radio"] {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  width: 15px;
+  height: 15px;
+  border: 1px solid #555;
+  border-radius: 50%;
+}
+
+input[type="radio"]:hover {
+  cursor: pointer;
+  border-color: hsl(169, 82%, 27%);
+}
+
+input[type="radio"]:checked {
+  background-image: url("./assets/images/icon-radio-selected.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  border: none;
+}
+
+input[type="checkbox"] {
+  appearance: none;
+  -moz-appearance: none;
+  -webkit-appearance: none;
+  width: 12px;
+  height: 12px;
+  border: 1px solid #555;
+}
+
+input[type="checkbox"]:checked {
+  background-image: url("./assets/images/icon-checkbox-check.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  border: none;
+}
+
+.error-state {
+  color: red;
+  font-family: inherit;
+}
+
+.last-error {
+  display: block;
+  margin-bottom: 12px;
+}
+
+.success {
+  border-radius: 15px;
+  color: white;
+  border: 1px solid black;
+  padding: 10px;
+  width: 300px;
+  position: absolute;
+  background-color: #2a4244;
+  display: none;
+  top: 65px;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.success-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.success p {
+  margin-top: 10px;
+  font-size: 0.8rem;
+}
+
+@media (min-width: 576px) {
+  body {
+    padding: 8%;
+  }
+
+  .main-container {
+    margin: 0 auto;
+    max-width: 500px;
+  }
+
+  .query-selector,
+  .name {
+    flex-direction: row;
+  }
+  .name {
+    gap: 10px;
+  }
+
+  .name .first,
+  .name .last {
+    flex-basis: 50%;
+  }
+
+  .query-selector div {
+    flex-basis: 50%;
+  }
+
+  textarea {
+    height: 100px;
+  }
+}

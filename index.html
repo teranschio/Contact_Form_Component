@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <title>Frontend Mentor | Contact form</title>
+  </head>
+  <body>
+    <div class="main-container">
+      <form action="" method="POST" novalidate>
+        <h2>Contact Us</h2>
+        <div class="name">
+          <div class="first">
+            <label for="first-name"
+              >First Name
+              <span class="color-green" aria-hidden="true">*</span></label
+            >
+            <input
+              type="text"
+              id="first-name"
+              name="first-name"
+              aria-required="true"
+              required
+            />
+            <small class="error-state"></small>
+          </div>
+          <div class="last">
+            <label for="last-name"
+              >Last Name
+              <span class="color-green" aria-hidden="true">*</span></label
+            >
+            <input
+              type="text"
+              id="last-name"
+              name="last-name"
+              aria-required="true"
+              required
+            />
+            <small class="error-state"></small>
+          </div>
+        </div>
+        <div class="emailid">
+          <label for="email-address"
+            >Email Address
+            <span class="color-green" aria-hidden="true">*</span></label
+          >
+          <input
+            type="email"
+            id="email-address"
+            name="email-address"
+            aria-required="true"
+            required
+          />
+          <small class="error-state"></small>
+        </div>
+        <div class="query">
+          <label
+            >Query Type
+            <span class="color-green" aria-hidden="true">*</span></label
+          >
+          <div class="query-selector">
+            <label>
+              <input type="radio" name="query-type" value="general" />
+              <h5>General Enquiry</h5>
+            </label>
+            <label>
+              <input type="radio" name="query-type" value="support" />
+              <h5>Support Request</h5>
+            </label>
+          </div>
+          <small class="error-state"></small>
+        </div>
+        <div class="comment">
+          <label for="message"
+            >Message
+            <span class="color-green" aria-hidden="true">*</span></label
+          >
+          <textarea
+            name="message"
+            id="message"
+            maxlength="500"
+            required
+            aria-required="true"
+          ></textarea>
+          <small class="error-state"></small>
+        </div>
+        <div class="declaration">
+          <input
+            type="checkbox"
+            name="declaration"
+            id="declaration"
+            required
+            aria-required="true"
+          />
+          <label for="declaration"
+            >I consent to being contacted by the team
+            <span class="color-green" aria-hidden="true">*</span></label
+          >
+        </div>
+        <small class="error-state last-error"></small>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+
+    <div class="success">
+      <div class="success-top">
+        <img src="./assets/images/icon-success-check.svg" alt="success" />
+        <h5>Message Sent!</h5>
+      </div>
+      <p>Thanks for completing the form. We'll be in touch soon!..</p>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
